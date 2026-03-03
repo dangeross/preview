@@ -1,0 +1,5 @@
+/target
+/repos
+/reviews
+.env
+*.log
